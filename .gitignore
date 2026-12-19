@@ -1,0 +1,44 @@
+# Block everything in _MODS by default
+*
+
+# Allow the .gitignore file itself
+!.gitignore
+!README.md
+
+
+# _Allowed mods_
+
+# Community A-4E-C
+!Community_A-4E-C_*/
+!Community_A-4E-C_*/**
+
+# HighDigitSAMs	
+!HighDigitSAMs_*/
+!HighDigitSAMs_*/**
+
+# Military Aircraft Mod
+!Military Aircraft Mod_*/
+!Military Aircraft Mod_*/**
+	
+#Military Aircraft Mod _ Liveries
+!Military Aircraft Mod_Liveries_*/
+!Military Aircraft Mod_Liveries_*/**
+	
+# Civil Aircraft Mod
+!Civil Aircraft Mod/
+!Civil Aircraft Mod/**
+	
+# 476 vFG - Air Weapons Range Objects
+!476 vFG - Air Weapons Range Objects*/
+!476 vFG - Air Weapons Range Objects*/**
+	
+# UH60L Mod
+!?_UH-60L_*/
+!?_UH-60L_*/**
+	
+# Modern F-15E Mod
+!ModernF15E-SDB/
+!ModernF15E-SDB/**
+
+
+# CurrentHill Mods
