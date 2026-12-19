@@ -1,0 +1,26 @@
+Shared Lua GBU-39/B SDB module and BRU-61/A racks for DCS World.
+
+This package registers ModernF15E_GBU_39 for Modern F-15E and external aircraft integrations. A Modern F-15E
+single-player flight verified guidance and damage. Read README.md for the loadout references, adapter requirements,
+and the remaining terminal-angle, external integration, and multiplayer tests.
+
+ONE package for servers, mission builders and players. It changes no game file.
+
+Mission builders: to use SDBs in a mission, place the static object "ModernF15E_SDB" (Static Object > Structures)
+anywhere on the map, then save. The mission then requires this mod: a server can't run it, and a player can't join it,
+without the mod installed. Use the Modern F-15E installation to add F-15E rack options in the loadout editor. Racks in a
+loadout do NOT replace the object: without it, SDBs are not usable in multiplayer. To turn SDBs off, delete the object.
+Warehouse: this package uses a separate ModernF15E_GBU_39 item. With limited warehouses, stock this item at every airfield
+or carrier where aircraft rearm. ED's stock GBU-39 inventory does not supply it; old stock is not converted automatically.
+Keep the mission's module requirement: mixing clients without this registered weapon is not a supported test.
+
+Server admins: install this mod on the server to run SDB missions. If players can't load SDBs, check the mission's
+warehouse stock of ModernF15E_GBU_39 (above). Modern F-15E itself runs only on players' PCs.
+
+Players: install the same module version to fly or watch SDB missions. Trajectory agreement across clients must still
+be verified with this weapon identity.
+
+Dropping SDBs from the F-15E needs the matching Lua-only Modern F-15E test build. Its multiplayer integration is enabled only in a mission that has the "ModernF15E_SDB"
+object; in single player, always. The tray updates its managed copy. Replace older OvGME or manually installed copies with this package.
+
+Install: OvGME (Saved Games\DCS as the mod root), or copy the Mods folder into Saved Games\DCS.
