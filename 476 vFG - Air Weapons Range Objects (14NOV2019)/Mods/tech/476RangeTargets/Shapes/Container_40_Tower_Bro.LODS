@@ -1,0 +1,6 @@
+model = {
+	lods = {
+		{"Container_40_Tower_Bro.edm",15000.000000};
+	};
+	collision_shell = "Container_40_Tower_Collision.edm";
+}

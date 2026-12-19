@@ -1,0 +1,5 @@
+model = {
+	lods = {
+		{"Aim_Off_Marker.edm",30000.000000};
+	};
+}

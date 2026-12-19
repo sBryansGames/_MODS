@@ -1,0 +1,8 @@
+model = {
+	lods = {
+		{"Tac_Strafe_Soft.edm",200.000000};
+		{"Tac_Strafe_Soft_L01.edm",1000.000000};
+		{"Tac_Strafe_Soft_L02.edm",30000.000000};
+	};
+	collision_shell = "Tac_Strafe_Soft_Collision.edm";
+}

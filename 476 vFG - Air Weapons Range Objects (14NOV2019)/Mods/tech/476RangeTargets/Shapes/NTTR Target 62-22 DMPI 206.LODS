@@ -1,0 +1,6 @@
+model = {
+	lods = {
+		{"NTTR Target 62-22 DMPI 206.edm",25000.000000};
+	};
+	collision_shell = "NTTR Target 62-22 DMPI 206_collision.edm";
+}

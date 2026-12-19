@@ -1,0 +1,6 @@
+model = {
+	lods = {
+		{"Tac_Revet_50x50x6_Sand_1.edm",30000.000000};
+	};
+	collision_shell = "Tac_Revet_50x50x6_Sand_1_Collision.edm";
+}

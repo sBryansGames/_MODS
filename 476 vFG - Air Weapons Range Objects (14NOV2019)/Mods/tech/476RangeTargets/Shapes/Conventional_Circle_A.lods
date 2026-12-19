@@ -1,0 +1,7 @@
+model = {
+	lods = {
+		{"Conventional_Circle_A.edm",15000.000000};
+		{"Conventional_Circle_A_L01.edm",30000.000000};
+	};
+	collision_shell = "Conventional_Circle_A_Collision.edm";
+}

@@ -1,0 +1,11 @@
+model = {
+	lods = {
+		{"Range_Tower_Main.edm",500.000000};
+		{"Range_Tower_Main_L01.edm",1000.000000};
+		{"Range_Tower_Main_L02.edm",3000.000000};
+		{"Range_Tower_Main_L03.edm",50000.000000};
+		{"Range_Tower_Main_L04.edm",10000.000000};
+		{"Range_Tower_Main_L05.edm",30000.000000};
+	};
+	collision_shell = "Range_Tower_Main_Collision.edm";
+}

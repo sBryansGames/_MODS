@@ -1,0 +1,6 @@
+model = {
+	lods = {
+		{"Tac_Bomb_MiG-29.edm",30000.000000};
+	};
+	collision_shell = "Tac_Bomb_Mig-29_Collision.edm";
+}

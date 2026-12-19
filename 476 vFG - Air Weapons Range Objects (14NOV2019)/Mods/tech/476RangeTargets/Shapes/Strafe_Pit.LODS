@@ -1,0 +1,7 @@
+model = {
+	lods = {
+		{"Strafe_Pit.edm",15000.000000};
+		{"Strafe_Pit_L01.edm",30000.000000};
+	};
+	collision_shell = "Strafe_Pit_Collision.edm";
+}
