@@ -1,0 +1,27 @@
+A-320
+
+A_320
+
+
+Name: A320
+Type: 
+Crew: 1
+Length: 
+Wing span:
+Height:
+Wing area:
+Weight Empty: 
+Max Takeoff Weight: 
+Max Landing Weight: 
+Internal Fuel: 
+Max Mach at altitude: 
+Max Mach at S/L: 
+Service ceiling: 
+Maximum range: 
+G limit: 
+Normal G: 
+Thrust Rating (ISA sea level): 
+
+
+Armament: 
+ 
