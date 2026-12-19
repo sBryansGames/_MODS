@@ -1,4 +1,4 @@
-### *README WIP*
+### *'README WIP'*
 # JTF-13 Required Mods (`_MODS`)
 
 Repo for all required mods for JTF-13 servers. [not including special events]
